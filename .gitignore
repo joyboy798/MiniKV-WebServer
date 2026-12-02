@@ -1,0 +1,13 @@
+build/
+build-linux/
+cmake-build-*/
+*.dSYM/
+*.o
+*.a
+*.so
+*.dylib
+*.out
+.DS_Store
+compile_commands.json
+.vscode/
+.idea/
